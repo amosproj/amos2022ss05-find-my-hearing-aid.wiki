@@ -5,10 +5,10 @@ This is the introduction
 
 # Overview
 Here we list our core functionalities. 
-|"Manage device"-feature  |"Signal strength"-feature  | "Geolocation"-feature
+|Feature 01|Feature 02|Feature 03|
 |--|--|--|
 |Das ist ein Test für dieses Bild  |Das ist ein Test für dieses Bild  |Das ist ein Test für dieses Bild |
-|![ManageDeviceFeature](https://user-images.githubusercontent.com/74047429/172401199-67e3af0b-85d5-41bd-a18f-50c62805ea14.jpg)|![ManageDeviceFeature](https://user-images.githubusercontent.com/74047429/172401199-67e3af0b-85d5-41bd-a18f-50c62805ea14.jpg)|![ManageDeviceFeature](https://user-images.githubusercontent.com/74047429/172401199-67e3af0b-85d5-41bd-a18f-50c62805ea14.jpg)|
+|![Manage_Device](https://user-images.githubusercontent.com/74047429/172403544-63819759-b800-4358-9cbf-c278bd1b924f.png)|![Signal_strength](https://user-images.githubusercontent.com/74047429/172403605-52972621-7efd-4033-9d0d-0bd34008c5b4.png)|![Geolocation](https://user-images.githubusercontent.com/74047429/172403656-05b7286b-e9b7-4d3e-ba95-4c9415f8a2dd.png)|
 
 
 
