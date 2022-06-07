@@ -2,7 +2,7 @@
 
 # Introduction
 This is the introduction
-> **Please note** that the name of the features, the exact description as well as the GUI will evolve as the project proceeds.
+> **Please note** that the name of the features, the related functionality as well as the GUI will evolve as the project proceeds.
 
 # Overview
 Based on the requirements provided by our customer, we identified the following **core features** of our app. 
