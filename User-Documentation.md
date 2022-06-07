@@ -2,9 +2,10 @@
 
 # Introduction
 This is the introduction
+> **Please note** that the name of the features, the exact description as well as the GUI will evolve as the project proceeds.
 
 # Overview
-Based on the requirements provided by our customer, we identified the following **core features** of our app. _Please note that the name of the features and the exact description will probably change as the project proceeds._
+Based on the requirements provided by our customer, we identified the following **core features** of our app. 
 ||Feature 01|Feature 02|Feature 03|
 |--|--|--|--|
 |Feature|![Manage_Device](https://user-images.githubusercontent.com/74047429/172404179-f1bfe786-f076-49a9-b497-d9f0e6174900.png)|![Signal_strength](https://user-images.githubusercontent.com/74047429/172404213-a1ded2b3-cbc1-40ac-8320-66e8e15350a3.png)|![Geolocation](https://user-images.githubusercontent.com/74047429/172404260-3d53aa10-d6ce-435b-8652-5a7f64690abb.png)|
