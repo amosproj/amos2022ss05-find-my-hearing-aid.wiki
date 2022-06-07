@@ -5,5 +5,5 @@ This repository contains the documentation of our project, which is carried out 
 
 ***
 
-1. Want to know more about the project in general? ➡️ Check out the [README](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/blob/main/README.md) of our project.  
+1. Want to know more about the project in general? Check out ➡️ [README](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/blob/main/README.md).  
 2. 
