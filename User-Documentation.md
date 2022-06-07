@@ -16,11 +16,14 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 
-## 1. See BLE devices
+## 1. Start screen of the app
 This is feature number 1.
 
-## 2. Connect to BLE devices. 
+## 2. Manage devices
 This is feature number 2.
 
-## 3. Connect to BLE devices. 
+## 3. Signal strength
+This is feature number 3.
+
+## 4. Geolocation
 This is feature number 3.
