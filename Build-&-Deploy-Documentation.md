@@ -3,14 +3,48 @@
 # Introduction
 This is the introduction
 
-# Overview
-Here we list our core functionalities. 
+## General Prerequisites
+- Visual Studio
+- Git
+- Xamarin >= 5.0
+- Repository already cloned via https
 
-## 1. See BLE devices
-This is feature number 1.
+_Hint for cloning the repository: If you're getting an "external filter 'git-lfs filter-process' failed" error please see https://sabicalija.github.io/git-lfs-intro/ how to fix this issue_
 
-## 2. Connect to BLE devices. 
-This is feature number 2.
 
-## 3. Connect to BLE devices. 
-This is feature number 3.
+# Build and Deploy the Xamarin application on Android via Visual Studio
+TODO
+
+# Build and Deploy the Xamarin application on iOS via Visual Studio
+
+## 1. Prerequisites for iOS
+- Mac
+- iPhone
+- Xcode
+- Apple ID
+
+## 2. Add Apple Account to Xcode
+- Open Xcode
+- Go to Xcode Menu -> Preferences -> Accounts -> press the add Button -> Add your Apple ID -> Login
+- Select Manage Certificates and if there isn't one listed add "Apple Development"
+- Close the Settings
+
+## 3. Create Xcode project
+- Open Xcode
+- Create a new Project
+- Select "App" in iOS
+- Choose a Product Name e.g. "FindMyBLEDevice"
+- Important: as Organization Identifier select com.companyname.FindMyBLEDevice (it has to be the same like defined in our info.plist file)
+- Select your AppleID with (Personal Team) as the Team
+- Connect your iPhone with your Mac with a cable, select your device and press the run button
+- You're now getting an error on your iPhone and on your Mac (You'll always get this error for new installed apps on this way). For that go on your Smartphone to Settings -> General -> VPN and Device Settings -> Developer App: your-apple-id -> Apple Development: your-apple-id -> Trust
+- Now press ok on your Mac
+- You can close Xcode now
+
+## 4. Update Run your Xamarin App
+- Open your Xamarin Project with Visual Studio
+- Go to Visual Studio Settings -> Preferences -> Publishing -> Apple Developer Accounts -> Add your Apple ID
+- Close the Settings
+- Select the iOS Project -> Select your iPhone Device -> Click run
+
+_Hint if your getting an error recheck if the Bundle Identifier of your Xcode and your Xamarin App are equal_
