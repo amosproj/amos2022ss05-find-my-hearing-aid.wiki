@@ -9,7 +9,7 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|--|--|
 |Feature|![Manage_Device](https://user-images.githubusercontent.com/74047429/172404179-f1bfe786-f076-49a9-b497-d9f0e6174900.png)|![Signal_strength](https://user-images.githubusercontent.com/74047429/172404213-a1ded2b3-cbc1-40ac-8320-66e8e15350a3.png)|![Geolocation](https://user-images.githubusercontent.com/74047429/172404260-3d53aa10-d6ce-435b-8652-5a7f64690abb.png)|
 |Description|User can display BLE devices that emit Bluetooth signal. He is also able to store these devices with an individually assigned name in the app. _Extensions to this feature will be discussed in later sprints._|When the user changes his location with his device, based on the changed Bluetooth signal sent from the BLE device and received by the user in the app, the distance to the BLE device is displayed. |User can display BLE devices that emit Bluetooth signal. He is also able to store these devices with an individually assigned name in the app. _Extensions to this feature will be discussed in later sprints._|
-|Possible tackled user problems|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly|▶️ User can´t find his BLE device and wants to navigate to it<br>|▶️ User has lost his device and wants to see on a map where it is located|
+|Possible tackled user problems|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly|▶️ User can´t find his BLE device in his house and wants to navigate to it<br>|▶️ User has lost his device and wants to see on a map where it is located|
 
 
 
