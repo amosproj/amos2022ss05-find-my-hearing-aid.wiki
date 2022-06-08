@@ -14,7 +14,11 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 ## 1. Start screen of the app
-![Start_Screen](https://user-images.githubusercontent.com/74047429/172572942-ee1e9e3b-1ada-4f6f-8d07-1a57fc9a1687.jpeg)
+|Screenshot|Description|
+|--|--|
+|![Start_Screen](https://user-images.githubusercontent.com/74047429/172572942-ee1e9e3b-1ada-4f6f-8d07-1a57fc9a1687.jpeg)|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly▶️ User can´t find his BLE device in his house and wants to navigate to it<br>|
+
+
 When you open the 
 
 ## 2. Manage devices
