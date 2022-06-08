@@ -19,3 +19,25 @@ The **BLE device database** is used to permanently store information about selec
 The **GUI component** either displays information gathered from the previous components, or guides the user in finding one or multiple specific BLE device(s).
 
 
+## Technology Stack
+### Smartphone App
+• Programming language: C#, XAML<br>
+• Android app: Xamarin Forms<br>
+• iOS app: Xamarin Forms<br>
+• Database: SQLite<br>
+
+### Development
+• IDE / Text editor: Visual Studio (recommended, not mandatory) • Version control: Git
+• Build tools: GitHub Actions (CI / CD)
+• Bluetooth test devices: Arduino
+• Linter: SonarLint
+Descriptions
+Xamarin Forms
+Xamarin Forms is a platform independent GUI solution based on Microsoft .NET. It compiles to a native application for each of the supported platforms.
+The technology was a requirement of our stakeholder and enables the team to support both popular mobile platforms by writing a single application.
+SQLite
+SQLite is the most prominent relational database used on mobile devices.
+Visual Studio
+Visual Studio is an IDE developed by Microsoft and officially the only supported tool to develop Xamarin Applications with.
+GitHub Actions
+GitHub Actions enables developers to automatically build, test, and deploy software projects hosted on GitHub via a CI/CD pipeline.
