@@ -1,7 +1,7 @@
 🚧 Status: June 8, 2022 | Version: 1
 
 # Introduction
-This is the introduction
+In this section, we will explain our underlying architecture. 
 > **Please note** that the design of our system is likely to change as our project proceeds. 
 
 # Overview
