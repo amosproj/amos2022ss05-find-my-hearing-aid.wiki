@@ -1,7 +1,7 @@
 🚧 Status: June 8, 2022 | Version: 1
 
 # Introduction
-This is the introduction
+In this section, we will explain how to build and deploy the app on your own device. Since we develope an plattform-independent app with Xamarin, the deployment on your device varies based on your operating system. Please check out the respective chapter. 
 
 ## General Prerequisites
 - Visual Studio
