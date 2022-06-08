@@ -32,7 +32,7 @@ Based on the requirements provided by our customer, we identified the following 
 ## 3. Signal strength
 |Screenshot|Description|
 |--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172581517-f4e36eb2-5ece-4ce2-af50-93e8eb7e52e5.jpg" alt="drawing" width="370"/>|▶️ Having clicked on the respective button next to the device, the user is navigated to the StrengthSearch<br> ▶️ You have to click on "OK" for the feature 02 to work|
+|<img src="https://user-images.githubusercontent.com/74047429/172581517-f4e36eb2-5ece-4ce2-af50-93e8eb7e52e5.jpg" alt="drawing" width="370"/>|▶️ Having clicked on the respective button next to the device, the user is navigated to the StrengthSearch<br> ▶️ At the bottom of the screen, you see the currently selected device<br> ▶️ The circle with the dark blue border changes based on your distance to the emmitting BLE device<br> ▶️ This helps to navigate to the lost BLE device|
 
 
 
