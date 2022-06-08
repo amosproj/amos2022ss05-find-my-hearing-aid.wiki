@@ -25,7 +25,7 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|
 |<img src="https://user-images.githubusercontent.com/74047429/172576536-62a302bd-e643-4972-bea8-7bf5cff74f23.jpeg" alt="drawing" width="370"/>|▶️ When you navigate to "Devices", the app asks for data access needed for the feature<br> ▶️ You have to click on "OK" for the feature 02 to work|
 |<img src="https://user-images.githubusercontent.com/74047429/172577077-d01bbf5a-d2cf-44e0-bc28-67eb506fb6de.jpeg" alt="drawing" width="370"/>|▶️ In addition, you have to enable GPS for the feature 03 to work|
-|<img src="https://user-images.githubusercontent.com/74047429/172577859-b58663f3-5f74-46d3-bf9b-493cbd8112dd.jpg" alt="drawing" width="370"/>|▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth devices that emmit a bluetooth signal are displayed<br> ▶️ By clicking on a listed device, |
+|<img src="https://user-images.githubusercontent.com/74047429/172577859-b58663f3-5f74-46d3-bf9b-493cbd8112dd.jpg" alt="drawing" width="370"/>|▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> ▶️ By clicking on a listed device, |
 
 
 
