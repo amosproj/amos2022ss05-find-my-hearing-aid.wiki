@@ -20,11 +20,15 @@ Based on the requirements provided by our customer, we identified the following 
 |<img src="https://user-images.githubusercontent.com/74047429/172575137-0187dc15-57a2-4365-b043-469cca13804f.jpeg" alt="drawing" width="370"/>|▶️ At the moment, the app menu shows 5 menu items<br> ▶️ **About**: Start screen of the app; _further development needed here_<br> ▶️ **Devices**: This item navigates you to our feature "Manage device"<br> ▶️ **StrengthSearch**: This item navigates you to our feature "Signal strength"<br> ▶️ **MapSearch**: This item navigates you to our feature "Geolocation"<br> ▶️ **Settings**: This item navigates you to our settings. At the moment, this is a placeholder for future development|
 
 
-
-When you open the 
-
 ## 2. Manage devices
-This is feature number 2.
+|Screenshot|Description|
+|--|--|
+|<img src="https://user-images.githubusercontent.com/74047429/172576536-62a302bd-e643-4972-bea8-7bf5cff74f23.jpeg" alt="drawing" width="370"/>|▶️ When you navigate to "Devices", the app asks for data allowance needed for the feature<br> ▶️ You have to click on "OK" for the feature in order to work|
+
+
+
+
+
 
 ## 3. Signal strength
 This is feature number 3.
