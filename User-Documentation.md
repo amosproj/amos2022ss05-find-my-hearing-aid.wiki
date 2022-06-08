@@ -13,11 +13,9 @@ Based on the requirements provided by our customer, we identified the following 
 |Sample user problems|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly|▶️ User can´t find his BLE device in his house and wants to navigate to it<br>|▶️ User has lost his device and wants to see on a map where lost it|
 
 
-
-
-
 ## 1. Start screen of the app
-This is feature number 1.
+![Start_Screen](https://user-images.githubusercontent.com/74047429/172572942-ee1e9e3b-1ada-4f6f-8d07-1a57fc9a1687.jpeg)
+When you open the 
 
 ## 2. Manage devices
 This is feature number 2.
