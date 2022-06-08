@@ -16,7 +16,7 @@ Based on the requirements provided by our customer, we identified the following 
 ## 1. Start screen of the app
 |Screenshot|Description|
 |--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172574248-c3d377b7-33b4-42f9-b1f1-22b2264cfdf8.jpeg" alt="drawing" width="200"/>|▶️ When you open the app on your device, the following screen appears<br> ▶️At the moment, this screen shows only the default page of Xamarin<br> ▶️Improvements on the start screen will follow shortly<br> ▶️By clicking on the burger menu, the menu of our app unfolds|
+|<img src="https://user-images.githubusercontent.com/74047429/172574248-c3d377b7-33b4-42f9-b1f1-22b2264cfdf8.jpeg" alt="drawing" width="500"/>|▶️ When you open the app on your device, the following screen appears<br> ▶️ At the moment, this screen shows only the default page of Xamarin<br> ▶️ Improvements on the start screen will follow shortly<br> ▶️ By clicking on the burger menu, the menu of our app unfolds|
 |as|asd|
 
 
