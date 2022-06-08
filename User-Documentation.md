@@ -38,4 +38,4 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 ## 4. Geolocation
-This is feature number 3.
+The Geolocation feature is not yet implemented. 
