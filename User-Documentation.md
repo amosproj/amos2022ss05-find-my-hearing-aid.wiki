@@ -17,7 +17,7 @@ Based on the requirements provided by our customer, we identified the following 
 |Screenshot|Description|
 |--|--|
 |<img src="https://user-images.githubusercontent.com/74047429/172574248-c3d377b7-33b4-42f9-b1f1-22b2264cfdf8.jpeg" alt="drawing" width="370"/>|▶️ When you open the app on your device, the following screen appears<br> ▶️ At the moment, this screen shows only the default page of Xamarin<br> ▶️ Improvements on the start screen will follow shortly<br> ▶️ By clicking on the burger menu, the menu of our app unfolds|
-|<img src="https://user-images.githubusercontent.com/74047429/172575137-0187dc15-57a2-4365-b043-469cca13804f.jpeg" alt="drawing" width="370"/>|▶️ |
+|<img src="https://user-images.githubusercontent.com/74047429/172575137-0187dc15-57a2-4365-b043-469cca13804f.jpeg" alt="drawing" width="370"/>|▶️ At the moment, the app menu shows 5 menu items<br> ▶️ About: Start screen of the app; _further development needed here_<br> ▶️ Devices: This item navigates you to our feature "Manage device"<br> ▶️ StrengthSearch: This item navigates you to our feature "Signal strength"<br> ▶️ MapSearch: This item navigates you to our feature "Geolocation"<br> ▶️ Settings: This item navigates you to our settings. At the moment, this is a placeholder for future development|
 
 
 
