@@ -12,7 +12,7 @@ In this section, we will explain our underlying architecture.
 
 
 ## Code Components
-<img src="https://user-images.githubusercontent.com/74047429/172585135-ba3c4c21-c3fb-4e21-83b7-a86afad199e9.jpg" alt="drawing" width="800"/>
+<img src="https://user-images.githubusercontent.com/74047429/172585135-ba3c4c21-c3fb-4e21-83b7-a86afad199e9.jpg" alt="drawing" width="600"/><br>
 Our App is based on the Xamarin Framework, which allows us to build for both, Android and iOS devices. It uses the respective software-interfaces of the OS to communicate to a BLE (Bluetooth Low Energy) device and the GPS satellite system. The App itself consist of three parts:<br>
 The **core component** contains the core functionality and manages the communication between all other components.<br>
 The **BLE device database** is used to permanently store information about selected BLE devices, most importantly their label and the location they were last connected at.<br>
