@@ -13,11 +13,11 @@ Based on the requirements provided by our customer, we identified the following 
 |Sample user problems|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly|▶️ User can´t find his BLE device in his house and wants to navigate to it<br>|▶️ User has lost his device and wants to see on a map where lost it|
 
 
-## 1. Start screen of the app
+## 1. Start screen of the app with menu
 |Screenshot|Description|
 |--|--|
 |<img src="https://user-images.githubusercontent.com/74047429/172574248-c3d377b7-33b4-42f9-b1f1-22b2264cfdf8.jpeg" alt="drawing" width="370"/>|▶️ When you open the app on your device, the following screen appears<br> ▶️ At the moment, this screen shows only the default page of Xamarin<br> ▶️ Improvements on the start screen will follow shortly<br> ▶️ By clicking on the burger menu, the menu of our app unfolds|
-|as|asd|
+|<img src="https://user-images.githubusercontent.com/74047429/172575137-0187dc15-57a2-4365-b043-469cca13804f.jpeg" alt="drawing" width="370"/>|▶️ |
 
 
 
