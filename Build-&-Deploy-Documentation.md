@@ -1,4 +1,4 @@
-🚧 Status: June 7, 2022 | Version: 1
+🚧 Status: June 8, 2022 | Version: 1
 
 # Introduction
 This is the introduction
@@ -13,7 +13,7 @@ _Hint for cloning the repository: If you're getting an "external filter 'git-lfs
 
 
 # Build and Deploy the Xamarin application on Android via Visual Studio
-TODO
+TBD
 
 # Build and Deploy the Xamarin application on iOS via Visual Studio
 
