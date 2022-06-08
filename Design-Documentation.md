@@ -2,6 +2,7 @@
 
 # Introduction
 This is the introduction
+> **Please note** that the design of our system is likely to change as our project proceeds. 
 
 # Overview
 Here we list our core functionalities. 
