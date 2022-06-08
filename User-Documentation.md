@@ -29,11 +29,13 @@ Based on the requirements provided by our customer, we identified the following 
 |<img src="https://user-images.githubusercontent.com/74047429/172581290-f26bfda7-b069-4496-872b-2c2efda64d39.jpg" alt="drawing" width="370"/>|▶️ Having changed the name of the listed BLE device, it now appears with the new name in the upper area<br> ▶️ The original name of the BLE device is still listed above with a smaller font size<br> ▶️ The button to the right of the device navigates the user to the signal strength feature |
 
 
-
-
-
 ## 3. Signal strength
-This is feature number 3.
+|Screenshot|Description|
+|--|--|
+|<img src="https://user-images.githubusercontent.com/74047429/172581517-f4e36eb2-5ece-4ce2-af50-93e8eb7e52e5.jpg" alt="drawing" width="370"/>|▶️ Having clicked on the respective button next to the device, the user is navigated to the StrengthSearch<br> ▶️ You have to click on "OK" for the feature 02 to work|
+
+
+
 
 ## 4. Geolocation
 This is feature number 3.
