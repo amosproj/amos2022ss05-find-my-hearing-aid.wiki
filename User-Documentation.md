@@ -23,9 +23,8 @@ Based on the requirements provided by our customer, we identified the following 
 ## 2. Manage devices
 |Screenshot|Description|
 |--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172576536-62a302bd-e643-4972-bea8-7bf5cff74f23.jpeg" alt="drawing" width="370"/>|▶️ When you navigate to "Devices", the app asks for data access needed for the feature<br> ▶️ You have to click on "OK" for the feature in order to work|
-
-
+|<img src="https://user-images.githubusercontent.com/74047429/172576536-62a302bd-e643-4972-bea8-7bf5cff74f23.jpeg" alt="drawing" width="370"/>|▶️ When you navigate to "Devices", the app asks for data access needed for the feature<br> ▶️ You have to click on "OK" for the feature 02 to work|
+|<img src="https://user-images.githubusercontent.com/74047429/172577077-d01bbf5a-d2cf-44e0-bc28-67eb506fb6de.jpeg" alt="drawing" width="370"/>|▶️ In addition, you have to enable GPS for the feature 03 to work|
 
 
 
