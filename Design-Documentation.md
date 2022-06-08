@@ -27,17 +27,16 @@ The **GUI component** either displays information gathered from the previous com
 • Database: SQLite<br>
 
 ### Development
-• IDE / Text editor: Visual Studio (recommended, not mandatory) • Version control: Git
-• Build tools: GitHub Actions (CI / CD)
-• Bluetooth test devices: Arduino
-• Linter: SonarLint
-Descriptions
-Xamarin Forms
-Xamarin Forms is a platform independent GUI solution based on Microsoft .NET. It compiles to a native application for each of the supported platforms.
-The technology was a requirement of our stakeholder and enables the team to support both popular mobile platforms by writing a single application.
-SQLite
-SQLite is the most prominent relational database used on mobile devices.
-Visual Studio
-Visual Studio is an IDE developed by Microsoft and officially the only supported tool to develop Xamarin Applications with.
-GitHub Actions
-GitHub Actions enables developers to automatically build, test, and deploy software projects hosted on GitHub via a CI/CD pipeline.
+• IDE / Text editor: Visual Studio (recommended, not mandatory)<br> 
+• Version control: Git<br>
+• Build tools: GitHub Actions (CI / CD)<br>
+• Bluetooth test devices: Arduino<br>
+• Linter: SonarLint<br>
+
+
+### Descriptions
+**Xamarin Forms**: Xamarin Forms is a platform independent GUI solution based on Microsoft .NET. It compiles to a native application for each of the supported platforms.
+The technology was a requirement of our stakeholder and enables the team to support both popular mobile platforms by writing a single application.<br>
+**SQLite**: SQLite is the most prominent relational database used on mobile devices.<br>
+**Visual Studio**: Visual Studio is an IDE developed by Microsoft and officially the only supported tool to develop Xamarin Applications with.<br>
+**GitHub Actions**: GitHub Actions enables developers to automatically build, test, and deploy software projects hosted on GitHub via a CI/CD pipeline.
