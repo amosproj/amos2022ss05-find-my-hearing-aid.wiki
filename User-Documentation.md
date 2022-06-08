@@ -23,7 +23,7 @@ Based on the requirements provided by our customer, we identified the following 
 ## 2. Manage devices
 |Screenshot|Description|
 |--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172576536-62a302bd-e643-4972-bea8-7bf5cff74f23.jpeg" alt="drawing" width="370"/>|▶️ When you navigate to "Devices", the app asks for data allowance needed for the feature<br> ▶️ You have to click on "OK" for the feature in order to work|
+|<img src="https://user-images.githubusercontent.com/74047429/172576536-62a302bd-e643-4972-bea8-7bf5cff74f23.jpeg" alt="drawing" width="370"/>|▶️ When you navigate to "Devices", the app asks for data access needed for the feature<br> ▶️ You have to click on "OK" for the feature in order to work|
 
 
 
