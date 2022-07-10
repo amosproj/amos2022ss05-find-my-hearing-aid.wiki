@@ -1,22 +1,40 @@
 🚧 Status: June 8, 2022 | Version: 1
 
 # Introduction
-In this section, we will explain our underlying architecture. 
-> **Please note** that the design of our system is likely to change as our project proceeds. 
+In this section, we will explain the underlying architecture of our app **Find my BLE-Device**. 
 
 ## Runtime Components
-|Figure|Description|
-|--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172584484-82d6183b-c13e-4b15-9bb5-662afb4c08ba.jpg" alt="drawing" width="4000"/>|To obtain the functionalities described in the [user documentation](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/wiki/User-Documentation), the project is divided into the following runtime component. The core part is the “Find my BLE device” application. The supportive platforms are either Android or iOS. The smartphone communicates with BLE devices via Bluetooth. The application can save at least two Bluetooth devices. In order to show your current location and save the latest position of your BLE device the app uses the smartphones internal GPS antenna to receive the current location.|
 
+<img src="https://user-images.githubusercontent.com/74047429/172584484-82d6183b-c13e-4b15-9bb5-662afb4c08ba.jpg" alt="drawing" width="600"/>
 
+To obtain the functionalities described in the [user documentation](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/wiki/User-Documentation), the project is divided into the following runtime components. The core part is the “Find my BLE device” application. The supportive platforms are Android and iOS. The smartphone communicates with BLE devices via [Bluetooh Low Energy](https://www.bluetooth.com/de/bluetooth-resources/intro-to-bluetooth-low-energy/). The application can save multiple BLE devices. In order to show your current location and save the latest position of your BLE device(s), the app uses the smartphones internal GPS antenna to receive the current location.
 
 ## Code Components
+
 <img src="https://user-images.githubusercontent.com/74047429/172585135-ba3c4c21-c3fb-4e21-83b7-a86afad199e9.jpg" alt="drawing" width="600"/><br>
-Our App is based on the Xamarin Framework, which allows us to build for both, Android and iOS devices. It uses the respective software-interfaces of the OS to communicate to a BLE (Bluetooth Low Energy) device and the GPS satellite system. The App itself consist of three parts:<br>
-The **core component** contains the core functionality and manages the communication between all other components.<br>
+
+Our App is based on the Xamarin Framework, which allows us to build for both, Android and iOS devices. It uses the respective software-interfaces of the OS to communicate to a BLE (Bluetooth Low Energy) device and the GPS satellites. The App itself consists of three parts:<br>
+The **core component** contains the core functionality and manages the communication between the other components.<br>
 The **BLE device database** is used to permanently store information about selected BLE devices, most importantly their label and the location they were last connected at.<br>
 The **GUI component** either displays information gathered from the previous components, or guides the user in finding one or multiple specific BLE device(s).
+
+## Structure within the app's core component
+
+<img src="https://user-images.githubusercontent.com/25779097/178143845-a2e75932-0fc9-4ac6-b7b1-a472e934f261.png" alt="drawing" width="600"/><br>
+
+The core of the application follows guideluines of the standard Xamarin-Forms framework. The MVVM-paradigm has been applied.
+The UI of the App gets defined is the `Views`, whereas Business-Logic is handled in `Models` and `Services`. Binding of the data from the services to the UI as well as User-Interaction on different pages are handled within `ViewModels`.
+The app gets instantiated as an `Application`-object. It (as well as the `AppShell`) is provided by the Xamarin-Forms framework. This object holds references to all of the services as static singletons. Every service takes care of its constrained tasks:
+
+* **Settings**: Holds the current state of user settings (pollin intervals, etc.)
+* **DevicesStore**: Holds the currently saved devices, as well as the globally *selected* device (gets then shown on e.g. MapSearchPage). Acts as an abstraction of the persistant database.
+* **Bluetooth**: Responsible for managing BLE connections, RSSI-Polling, ...
+* **Geolocation**: Responsible for getting GPS-coordinates
+
+The `ViewModels` can access all of the (exposed) data from the services via calling the static singletons, e.g.
+`App.Bluetooth.DoSomething()`. 
+
+As this app saves latest locations of saved BLE-devices, a functionality of executing certain tasks periodically had to be implemented. This has been realized in the `UpdateService`, which is held by the central `App`-instance as well. It has access to all services of the app, and executes certain tasks (e.g. updating & saving latest locations of BLE-devices) in the background throughout the whole life-cycle of the app. It gets started when the app launches, and terminates only on the termination of the app.
 
 
 ## Technology Stack
