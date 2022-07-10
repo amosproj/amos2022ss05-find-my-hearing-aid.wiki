@@ -1,7 +1,7 @@
 🚧 Status: June 8, 2022 | Version: 1
 
 # Introduction
-In this section, we will explain how to build and deploy the app on your own device. Since we develope an plattform-independent app with Xamarin, the deployment on your device varies based on your operating system. Please consult the respective description based on your individual device below. 
+In this section, we will explain how to build and deploy the app on your own device. Since we develop a cross-plattform app with Xamarin, the deployment on your device varies based on your operating system. Please consult the respective description based on your individual device below. 
 
 ## General Prerequisites
 - Visual Studio
@@ -13,7 +13,24 @@ _Hint for cloning the repository: If you're getting an "external filter 'git-lfs
 
 
 # Build and Deploy the Xamarin application on Android via Visual Studio
-TBD
+
+## 1. Prerequisites for Android
+
+- Windows- or MacOS machine with Visual Studio (if unclear, follow the [official guidelines](https://docs.microsoft.com/de-de/xamarin/get-started/installation/?pivots=windows)) 
+- Android-phone
+
+## 2. Android SDK
+
+Make sure you have an Android-SDK installed on your computer. Don't worry, when configuring Visual Studio for building with Xamarin, this should have happened automatically.
+
+## 3. Developer Settings
+
+Make sure you have activated the so called *Developer Settings* on your phone. 
+Refer to [this](https://developer.android.com/studio/debug/dev-options) for further information, if needed.
+
+## 4. Run the app
+
+Connect your phone via an USB-cable to your PC, make sure you have selected the Solution `FindMyBLEDevice`, and click on the green Run-Button with your devices name next to it.
 
 # Build and Deploy the Xamarin application on iOS via Visual Studio
 
