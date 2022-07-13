@@ -58,3 +58,6 @@ The technology was a requirement of our stakeholder and enables the team to supp
 **SQLite**: SQLite is the most prominent relational database used on mobile devices.<br>
 **Visual Studio**: Visual Studio is an IDE developed by Microsoft and officially the only supported tool to develop Xamarin Applications with.<br>
 **GitHub Actions**: GitHub Actions enables developers to automatically build, test, and deploy software projects hosted on GitHub via a CI/CD pipeline.
+
+## RSSI - Meter calculation
+To be filled by Leo. 
