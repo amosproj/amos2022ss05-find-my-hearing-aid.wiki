@@ -1,4 +1,4 @@
-🚧 Status: June 8, 2022 | Version: 1
+🚧 Status: July 12, 2022 | Version: 2
 
 # Introduction
 In this section, we will explain how to build and deploy the app on your own device. Since we develop a cross-plattform app with Xamarin, the deployment on your device varies based on your operating system. Please consult the respective description based on your individual device below. 
