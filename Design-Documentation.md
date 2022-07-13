@@ -1,4 +1,4 @@
-🚧 Status: June 8, 2022 | Version: 1
+🚧 Status: July 12, 2022 | Version: 2
 
 # Introduction
 In this section, we will explain the underlying architecture of our app **Find my BLE-Device**. 
