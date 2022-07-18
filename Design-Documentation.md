@@ -61,3 +61,6 @@ The technology was a requirement of our stakeholder and enables the team to supp
 
 ## RSSI - Meter calculation
 To be filled by Leo. 
+
+## Testing
+To be filled in Sprint 13 --> Issue #255
