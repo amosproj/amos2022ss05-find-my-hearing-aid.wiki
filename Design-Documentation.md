@@ -11,14 +11,7 @@ To obtain the functionalities described in the [user documentation](https://gith
 
 ## Code Components
 
-<img src="https://user-images.githubusercontent.com/74047429/172585135-ba3c4c21-c3fb-4e21-83b7-a86afad199e9.jpg" alt="drawing" width="600"/><br>
-
-Our App is based on the Xamarin Framework, which allows us to build for both, Android and iOS devices. It uses the respective software-interfaces of the OS to communicate to a BLE (Bluetooth Low Energy) device and the GPS satellites. The App itself consists of three parts:<br>
-The **core component** contains the core functionality and manages the communication between the other components.<br>
-The **BLE device database** is used to permanently store information about selected BLE devices, most importantly their label and the location they were last connected at.<br>
-The **GUI component** either displays information gathered from the previous components, or guides the user in finding one or multiple specific BLE device(s).
-
-## Structure within the app's core component
+Our App is based on the Xamarin Framework, which allows us to build for both, Android and iOS devices. It uses the respective software-interfaces of the OS to communicate to a BLE (Bluetooth Low Energy) device and the GPS satellites. 
 
 <img src="https://user-images.githubusercontent.com/25779097/178143845-a2e75932-0fc9-4ac6-b7b1-a472e934f261.png" alt="drawing" width="600"/><br>
 
