@@ -2,6 +2,7 @@
 
 # Introduction
 In this section, we will explain how to build and deploy the app on your own device. Since we develop a cross-plattform app with Xamarin, the deployment on your device varies based on your operating system. Please consult the respective description based on your individual device below. 
+In addition, we will explain how to download and install a ready-made .apk-file to your Android-Device.
 
 ## General Prerequisites
 - Visual Studio
@@ -10,7 +11,6 @@ In this section, we will explain how to build and deploy the app on your own dev
 - Repository already cloned via https
 
 _Hint for cloning the repository: If you're getting an "external filter 'git-lfs filter-process' failed" error please see https://sabicalija.github.io/git-lfs-intro/ how to fix this issue_
-
 
 # Build and Deploy the Xamarin application on Android via Visual Studio
 
@@ -51,17 +51,25 @@ Connect your phone via an USB-cable to your PC, make sure you have selected the 
 - Create a new Project
 - Select "App" in iOS
 - Choose a Product Name e.g. "FindMyBLEDevice"
-- Important: as Organization Identifier select com.companyname.FindMyBLEDevice (it has to be the same like defined in our info.plist file)
+- Important: as Organization Identifier select com.amos.FindMyBLEDevice (it has to be the same like defined in our info.plist file)
 - Select your AppleID with (Personal Team) as the Team
 - Connect your iPhone with your Mac with a cable, select your device and press the run button
 - You're now getting an error on your iPhone and on your Mac (You'll always get this error for new installed apps on this way). For that go on your Smartphone to Settings -> General -> VPN and Device Settings -> Developer App: your-apple-id -> Apple Development: your-apple-id -> Trust
 - Now press ok on your Mac
 - You can close Xcode now
 
-## 4. Update Run your Xamarin App
+## 4. Run the app
 - Open your Xamarin Project with Visual Studio
 - Go to Visual Studio Settings -> Preferences -> Publishing -> Apple Developer Accounts -> Add your Apple ID
 - Close the Settings
 - Select the iOS Project -> Select your iPhone Device -> Click run
 
-_Hint if your getting an error recheck if the Bundle Identifier of your Xcode and your Xamarin App are equal_
+_Hint if you're getting an error: recheck if the Bundle Identifier of your Xcode and your Xamarin App are equal_
+
+# Installing the produced .apk-file
+
+Our CI/CD-Pipeline automatically generates and uploads an .apk-file, which is ready to be installed on any Android-Device.
+Simply check out the latest run of our pipeline on the `main` branch. Pipeline-runs can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/actions).
+At the bottom of the page, the .apk-file can be found amongst the artifacts.
+Simply download this file to your Android-Device & install the app.
+
