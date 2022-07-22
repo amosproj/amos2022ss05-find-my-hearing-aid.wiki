@@ -64,8 +64,7 @@ To be filled by Leo.
 
 ## Testing
 
-
-This provides a short overview of how we implemented tests in this project.
+A short summary about how we integrated testing in this project.
 
 ### Overview
 We applied several kinds of tests:
@@ -81,7 +80,7 @@ We applied several kinds of tests:
 
 #### Unit-Tests 
 
-Testing the essential parts of our business-logic (Bluetooth connectivity, GPS-connectivity, local database). 
+We test essential parts of our business-logic (Bluetooth connectivity, GPS-connectivity, local database) with Unit Tests. 
 All implemented Unit-Tests can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/tree/main/Implementation/FindMyBLEDevice.Tests).
 
 ##### Comments
@@ -90,48 +89,47 @@ We tried to always maintain a stable code-coverage on our services, aiming for a
 
 #### ViewModel-Tests
 
-Verifying correct values of ViewModel-states.
+We insure correct values of ViewModel-states by implementing ViewModel-Tests.
 All implemented ViewModel-Tests can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/tree/main/Implementation/FindMyBLEDevice.Tests/ViewModelTests).
 
 ##### Comments
 
-Every ViewModel should be covered with at least some tests. We had problems of identifying the *golden* amount of tests per ViewModel. (When do you stop?). Definitely an issue we (as a whole team) would have to work upon in the future, maybe establish some guideluines.
+Every ViewModel is now covered with at least some tests. We had problems of identifying the *golden* amount of tests per ViewModel. ("When do you stop?"). This definitely presents an issue we (as the whole team) would have to work upon in the future, maybe via establishing some guideluines on this topic.
 
 #### UI-Tests
 
-Testing a correct connection between the ViewModels and the Views.
+The aim of the written UI-Tests is to verify a functioning connection between the ViewModels and the Views.
 UI-Tests can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/tree/main/Implementation/FindMyBLEDevice.UITests). 
 **Attention**:
 * They are **NOT** working in iOS as of now. We did not manage to get that running.
 * As of now, there have been some radical changes in our UI, the tests have not been adapted yet.
 
-
 #### Explorative Tests
 
-We also added some User-Scenarios - features, we would like to work seemlessly in our app.
+We also added some User-Scenarios: features, we would like to see working seemlessly in our app.
 We then proceeded to manually execute those by hand. This way, we can make sure everything works fine and we have the opportunity to make some change proposals.
 Documentation about this procedure can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/blob/main/Documentation/explorative_tests.md).
 
 ### CI/CD-Pipeline
 
-We have implemented a CI/CD-Pipeline with *Github Actions*, which automatically gets triggered on specified branches.
-It runs Unit- as well as ViewModel tests, automatically produces a Test-Coverage-Report, and builds our .apk.
+We have implemented a CI/CD-Pipeline with *Github Actions*, which automatically gets triggered on pushes to specified branches.
+It runs Unit- as well as ViewModel-Tests, automatically produces a Test-Coverage-Report, and builds our .apk.
 The results (coverage-report and the .apk) are uploaded as artifacts to the respective pipeline-run.
-It can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/actions).
+The pipeline can be found [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/actions).
  
- ### Reflections
+### Reflections
 
-**How did we coordinate the implementations of tests?**
+**How did we coordinate implementing tests?**
 
 We just split up the source-files. Developers tried to cover one file at a time. If time was left, one could always add some other tests to additional files as well. We had no specific distribution. It rather was a cumulative effort.
 
 **How did we track our progress?**
 
-The mentioned Coverage-Reports are giving a good estimate at first glance, on how far advanced we are.
+The mentioned Coverage-Reports are giving a good estimate at first glance on how far advanced we are.
 
 **Upsides, Downsides, possible changes for potential future work?**
 
 **\+** Flexible, adjustable to the time/prioritization-schedule 
 **\-** No definite responsibilities, you often end up testing your own code
 
-**Possible changes**: Change of general attitude: Testing as *essential* part of implementing features. Be prepared to spend a considerable amount of time and effort on testing, maybe it gets less annoying then.
+**Possible changes**: Change of general attitude: Interpret testing as an *essential* part of implementing features. Be prepared to spend a considerable amount of time and effort on testing, maybe it gets better integrated in the routine that way.
