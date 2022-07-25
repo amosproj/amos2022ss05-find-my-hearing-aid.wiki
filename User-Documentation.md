@@ -41,11 +41,12 @@ Based on the requirements provided by our customer, we identified the following 
 ▶️ The button to the right of the device navigates the user to the signal strength feature 
 
 
+## 3. Strength Search: 
+|Screen 03.1|
+|--|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
 
 
-
-Map Search: 
-<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">
 
 
 
