@@ -46,33 +46,31 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859646-66b7d90b-0392-40dd-bdd6-2c0ffe0eac6c.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859692-7817cebd-f1e0-419a-9b66-273bdd33f122.png">|
 
+▶️ When the user navigates to the signal strenght solution this screen appears<br> 
+▶️ Above the circle it states which device is currenty connected and displays the approximate distance to it<br> 
+▶️ The varying circle indicates wether the user is moving closer or further away from the device<br> 
+▶️ The button below the circle again provides the name of the current device and allows the user to change it by clicking it
+
 ## 4. Map Search: 
 |Screen 04.1|
 |--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
+▶️ When the user navigates to the MapSearch solution this screen appears<br> 
+▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
+▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> 
+▶️ The blue circle displays the current location of the smartphone<br> 
+▶️ The button below the map provides the name of the current device and allows the user to change it by clicking it
 
 
 
 
+## 5. Settings: 
+|Screen 05.1|
+|--|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
+▶️ When the user navigates to the MapSearch solution this screen appears<br> 
+▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
+▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> 
+▶️ The blue circle displays the current location of the smartphone<br> 
+▶️ The button below the map provides the name of the current device and allows the user to change it by clicking it
 
-
-## 3. Signal strength
-|Screenshot|Description|
-|--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172581517-f4e36eb2-5ece-4ce2-af50-93e8eb7e52e5.jpg" alt="drawing" width="370"/>|▶️ When the user navigates to the signal strenght solution this screen appears<br> ▶️ Above the circle it states which device is currenty connected and displays the approximate distance to it<br> ▶️ The varying circle indicates wether the user is moving closer or further away from the device<br> ▶️The button below the circle again provides the name of the current device and allows the user to change it by clicking it |
-
-
-
-
-## 4. Geolocation
-|Screenshot|Description|
-|--|--|
-| Placeholder for MapSearch Picture | ▶️ When the user navigates to the MapSearch solution this screen appears<br> ▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> ▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> ▶️ The blue circle displays the current location of the smartphone<br> ▶️The button below the map provides the name of the current device and allows the user to change it by clicking it |
-
-## 5. Settings
-|Screenshot|Description|
-|--|--|
-
-## 4. Guidance
-|Screenshot|Description|
-|--|--|
