@@ -54,6 +54,7 @@ Based on the requirements provided by our customer, we identified the following 
 |Screen 04.1|
 |--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
+
 ▶️ When the user navigates to the MapSearch solution this screen appears<br> 
 ▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
 ▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> 
@@ -67,6 +68,7 @@ Based on the requirements provided by our customer, we identified the following 
 |Screen 05.1|
 |--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
+
 ▶️ When the user navigates to the MapSearch solution this screen appears<br> 
 ▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
 ▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> 
