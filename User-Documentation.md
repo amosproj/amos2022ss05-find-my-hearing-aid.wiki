@@ -12,11 +12,12 @@ Based on the requirements provided by our customer, we identified the following 
 |Sample user problems|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly <br> ▶️ User wants to scan new devices in current surrounding |▶️ User can´t find his BLE device in his house and wants to navigate to it<br> ▶️ User wants to know when his device is in close range or out of range|▶️ User has lost his device and wants to see on a map where exactly he lost it<br> ▶️ Smartphone doesn´t receive a Bluetooth signal, so the user wants to switch to Map Search|
 
 
-## 1. Start screen of the app with menu
+## 1. Start screen of the app
 |Screenshot|Description|
 |--|--|
-|<img src="https://user-images.githubusercontent.com/74047429/172574248-c3d377b7-33b4-42f9-b1f1-22b2264cfdf8.jpeg" alt="drawing" width="370"/>|▶️ When you open the app on your device, the following screen appears<br> ▶️ The two central buttons allow you to switch to the respective features<br> ▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> ▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> ▶️ On the top right corner the user has the chance to reach the guidance menu |
-|<img src="https://user-images.githubusercontent.com/74047429/172575137-0187dc15-57a2-4365-b043-469cca13804f.jpeg" alt="drawing" width="370"/>|▶️ TBD|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857007-8ca3e048-7fb5-4de8-b4cb-3873cb4062cb.png">|▶️ When you open the app on your device, the following screen appears<br> ▶️ The two central buttons allow you to switch to the respective features<br> ▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> ▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> ▶️ On the top right corner the user has the chance to reach the guidance menu |
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857459-43429c9b-ef8a-4e08-a02a-c78e07a19fc8.png">|▶️ TBD|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857739-31c89c9d-e0ae-48b2-a593-b56a866f8814.png">|▶️ TBD|
 
 
 ## 2. Manage devices
