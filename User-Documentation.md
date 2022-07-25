@@ -15,7 +15,7 @@ Based on the requirements provided by our customer, we identified the following 
 ## 1. Start screen of the app
 |Screenshot|Description|
 |--|--|
-|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180857007-8ca3e048-7fb5-4de8-b4cb-3873cb4062cb.png">|▶️ When you open the app on your device, the following screen appears<br> ▶️ The two central buttons allow you to switch to the respective features<br> ▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> ▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> ▶️ On the top right corner the user has the chance to reach the guidance menu |
+|<img width="400" alt="image" src="https://user-images.githubusercontent.com/74047429/180857007-8ca3e048-7fb5-4de8-b4cb-3873cb4062cb.png">|▶️ When you open the app on your device, the following screen appears<br> ▶️ The two central buttons allow you to switch to the respective features<br> ▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> ▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> ▶️ On the top right corner the user has the chance to reach the guidance menu |
 |<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180857459-43429c9b-ef8a-4e08-a02a-c78e07a19fc8.png">|▶️ TBD|
 |<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180857739-31c89c9d-e0ae-48b2-a593-b56a866f8814.png">|▶️ TBD|
 
