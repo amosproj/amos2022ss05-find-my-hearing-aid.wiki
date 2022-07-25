@@ -13,21 +13,46 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 ## 1. Start screen of the app
-|Screenshot|Description|
-|--|--|
-|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180857007-8ca3e048-7fb5-4de8-b4cb-3873cb4062cb.png">|▶️ When you open the app on your device, the following screen appears<br> ▶️ The two central buttons allow you to switch to the respective features<br> ▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> ▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> ▶️ On the top right corner the user has the chance to reach the guidance menu |
-|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180857459-43429c9b-ef8a-4e08-a02a-c78e07a19fc8.png">|▶️ TBD|
-|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180857739-31c89c9d-e0ae-48b2-a593-b56a866f8814.png">|▶️ TBD|
+|Screen 01.1|Screen 01.2|Screen 01.3|
+|--|--|--|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857007-8ca3e048-7fb5-4de8-b4cb-3873cb4062cb.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857459-43429c9b-ef8a-4e08-a02a-c78e07a19fc8.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857739-31c89c9d-e0ae-48b2-a593-b56a866f8814.png">|
+
+
+▶️ When you open the app on your device, the following screen appears<br> 
+▶️ The two central buttons allow you to switch to the respective features<br> 
+▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> 
+▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> 
+▶️ On the top right corner the user has the chance to reach the guidance menu
 
 
 ## 2. Manage devices
-|Screenshot|Description|
-|--|--|
-|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">|▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> ▶️ By clicking on a listed device, you can change its name and it is now listed unter "Saved Devices"<br> ▶️ The point on the left of the name indicates if the device is currently emitting a bluetooth signal. If yes its green, if no grey.<br> ▶️ When clicking on the gear wheel the user is able to edit the label of the devide|
-| Placeholder for label change screenshot, to be inserted later | ▶️ The user can edit the name of the device and save it afterwards. <br> ▶️ The user is also allowed to delete the device from the saved device list|
-|<img src="https://user-images.githubusercontent.com/74047429/172581290-f26bfda7-b069-4496-872b-2c2efda64d39.jpg" alt="drawing" width="370"/>|▶️ Having changed the name of the listed BLE device, it now appears with the new name in the upper area<br> ▶️ The original name of the BLE device is still listed below with a smaller font size<br> ▶️ The button to the right of the device navigates the user to the signal strength feature |
+|Screen 02.1|Screen 02.2|Screen 02.3|
+|--|--|--|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859034-9c36f1f6-6fb9-4fb8-830d-444b7a1518d4.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859212-0f1b0170-723d-4318-bd87-92e35b077858.png">|
 
-<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180859034-9c36f1f6-6fb9-4fb8-830d-444b7a1518d4.png">
+▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> 
+▶️ By clicking on a listed device, you can change its name and it is now listed unter "Saved Devices"<br> 
+▶️ The point on the left of the name indicates if the device is currently emitting a bluetooth signal. If yes its green, if no grey.<br> 
+▶️ When clicking on the gear wheel the user is able to edit the label of the devide<br>
+▶️ The user can edit the name of the device and save it afterwards. <br> 
+▶️ The user is also allowed to delete the device from the saved device list<br>
+▶️ Having changed the name of the listed BLE device, it now appears with the new name in the upper area<br> 
+▶️ The original name of the BLE device is still listed below with a smaller font size<br> 
+▶️ The button to the right of the device navigates the user to the signal strength feature 
+
+
+
+
+
+Map Search: 
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">
+
+
+
+Strength Search: 
+<img width="426" alt="image" src="https://user-images.githubusercontent.com/74047429/180859646-66b7d90b-0392-40dd-bdd6-2c0ffe0eac6c.png">
+<img width="426" alt="image" src="https://user-images.githubusercontent.com/74047429/180859692-7817cebd-f1e0-419a-9b66-273bdd33f122.png">
+
 
 
 
