@@ -42,17 +42,16 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 ## 3. Strength Search: 
-|Screen 03.1|
+|Screen 03.1|Screen 03.2|
+|--|--|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859646-66b7d90b-0392-40dd-bdd6-2c0ffe0eac6c.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859692-7817cebd-f1e0-419a-9b66-273bdd33f122.png">|
+
+## 4. Map Search: 
+|Screen 04.1|
 |--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
 
 
-
-
-
-Strength Search: 
-<img width="426" alt="image" src="https://user-images.githubusercontent.com/74047429/180859646-66b7d90b-0392-40dd-bdd6-2c0ffe0eac6c.png">
-<img width="426" alt="image" src="https://user-images.githubusercontent.com/74047429/180859692-7817cebd-f1e0-419a-9b66-273bdd33f122.png">
 
 
 
