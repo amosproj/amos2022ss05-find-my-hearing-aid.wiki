@@ -6,9 +6,8 @@ With this user documentation we want to enable our users to **operate with our p
 
 # Overview
 Based on the requirements provided by our customer, we identified the following **core features** of our app. 
-||Feature 01|Feature 02|Feature 03|
+|Main Features|Manage Device|Strength Search|Map Search|
 |--|--|--|--|
-|Feature|Manage Device|Strength Search|Map Search|
 |Description|User can display BLE devices that emit Bluetooth signal. He is also able to store these devices with an individually assigned name in the app. User is also able to Scan for new devices. When previously assigned devices, "saved devices" are within signal range, a green hint is displayed |When the user want to find their BLE device in its near surrounding the Signal Strength feature can be used. It indicates the distance change with a changing circle and displays on top the current distance in meters. It also shows the user whenever they are not receiving a signal or are in immediate environment. | With the help of geolocation feature, the user can see on a map where the BLE device is located at the time of the last signal receive.|
 |Sample user problems|▶️ User wants to see overview of his BLE devices<br> ▶️ User wants to access known BLE devices quickly <br> ▶️ User wants to scan new devices in current surrounding |▶️ User can´t find his BLE device in his house and wants to navigate to it<br> ▶️ User wants to know when their device is in close range or out of range|▶️ User has lost his device and wants to see on a map where lost it|
 
