@@ -1,4 +1,4 @@
-🚧 Status: July 12, 2022 | Version: 2
+🚧 Status: July 25, 2022 | Version: 3
 
 # Introduction
 In this section, we will explain the underlying architecture of our app **Find my BLE-Device**. 
@@ -52,8 +52,93 @@ The technology was a requirement of our stakeholder and enables the team to supp
 **Visual Studio**: Visual Studio is an IDE developed by Microsoft and officially the only supported tool to develop Xamarin Applications with.<br>
 **GitHub Actions**: GitHub Actions enables developers to automatically build, test, and deploy software projects hosted on GitHub via a CI/CD pipeline.
 
-## RSSI - Meter calculation
-To be filled by Leo. 
+
+## RSSI-to-Meter calculation
+
+### Formula
+
+The distance estimation displayed on the Strength Search page is based on RSSI (Received Signal Strength Indication) values. We use the following formula to convert them into spatial distance in meters: 
+
+
+```
+distance = 10 ^ ( (txPower - RSSI) / (10 * e) )
+```
+> https://medium.com/beingcoders/convert-rssi-value-of-the-ble-bluetooth-low-energy-beacons-to-meters-63259f307283
+
+Apart from the RSSI values themselves, this formula also depends on the txPower (or measured power) of the specific target device at hand and on a (more or less) constant environmental factor e. 
+
+### txPower 
+
+The txPower (or measured power) is defined as the RSSI value at exactly 1 meter distance. This value can be provided by the target device via the [txPower Characteristic](https://github.com/xabre/xamarin-bluetooth-le/blob/c349dafa32ff653b0253ab2ce93c7361bdd94df3/Source/Plugin.BLE.Abstractions/KnownCharacteristics.cs#L106) (0x2a07) of the [txPower Service](https://github.com/xabre/xamarin-bluetooth-le/blob/c349dafa32ff653b0253ab2ce93c7361bdd94df3/Source/Plugin.BLE.Abstractions/KnownServices.cs#L45) (0x1804), but may be inaccurate and need manual fine-tuning by trial-and-error, since it depends on the device's surroundings. (See https://stackoverflow.com/questions/36862185/what-exactly-is-txpower-for-bluetooth-le-and-how-is-it-used) 
+
+We did a test series to determine sensible values for the txPower of our Arduino test devices with the following results: 
+
+| Scenario \ Distance | Outdoors (a few meters away from a building) | Indoors (without walls in between) | Indoors (with walls in between) | Comments         |
+| ------------------- | -------------------------------------------- | ---------------------------------- | ------------------------------- | ---------------- |
+| 1 m                 | [-65, -70]                                   | [-65, -70]                         | (1 wall) [-75, -80]             | -> txPower ≈ -70 |
+
+(RSSI measurements are quite volatile and heavily dependent on environmental factors, which is why the test results consist of number ranges, rather than specific numbers.)
+
+In compliance with these results, we chose `-70`  as the default value for txPower in case the target device does not provide it via the aforementioned service and characteristic. 
+
+### Environmental factor 
+
+At a distance of 1 meter, the environmental factor e is irrelevant for the distance formula (because txPower and RSSI have the same value their difference is `0`, so any value for e, except 0, yields the same result of `10 ^ 0 = 1` ). So in order to find a reasonable value for the environmental factor e, the experiments were extended by RSSI measurements at different distances. Since the actual distance, the RSSI value, and a good estimation of txPower were known, these measurements could then be used calculate an estimation for the environmental factor by solving the base formula for e: 
+
+```
+e = ( (txPower - RSSI) / log_10(distance) ) / 10
+```
+
+The additional test results and according estimations were as follows: 
+
+| Scenario \ Distance | Outdoors (a few meters away from a building) | Indoors (without walls in between) | Indoors (with walls in between) | Comments         |
+| ------------------- | -------------------------------------------- | ---------------------------------- | ------------------------------- | ---------------- |
+| 1 m                 | [-65, -70]                                   | [-65, -70]                         | (1 wall) [-75, -80]             | -> txPower ≈ -70 |
+|                     | e irrelevant                                 | e irrelevant                       | e irrelevant                    |                  |
+| 2 m                 | [-80, -90]                                   | [-70, -80]                         | (1 wall) [-75, -80]             |                  |
+|                     | -> e ≈ [3.3, 6.6]                            | -> e ≈ [0.0, 3.3]                  | -> e ≈ [1.7, 3.3]               | avg(e) ≈ 3.0     |
+| 5 m                 | [-85, -90]                                   | [-75, -85]                         | (2 walls) [-85, -90]            |                  |
+|                     | -> e ≈ [2.1, 2.9]                            | -> e ≈ [0.7, 2.1]                  | -> e ≈ [2.1, 2.9]               | avg(e) ≈ 2.1     |
+| 10 m                | [-85, -95]                                   | [-80, -90]                         | (3 walls) [-90, -100]           |                  |
+|                     | -> e ≈ [1.5, 2.5]                            | -> e ≈ [1.0, 2.0]                  | -> e ≈ [2.0, 3.0]               | avg(e) ≈ 2.0     |
+| Summary             | avg(e) ≈ 3.2                                 | avg(e) ≈ 1.5                       | avg(e) ≈ 2.5                    | avg(e) ≈ 2.4     |
+
+In compliance with these results, we chose `2.5` as our estimation for the environmental factor e. But the high variation in values tells us that it is difficult to accurately estimate the distance based on RSSI values alone. 
+
+### RSSI buffering 
+
+This volatility of RSSI values during measurement also negatively impacts the user experience of the Strength Search. The distance values change so fast that that one almost can't read them. Decreasing the poll rate would result in outlier values (which occur quite often due to the inaccurate nature of these measurements) being displayed longer. Instead, we average RSSI measurements over time. 
+
+The first version averages the last `N` RSSI values by storing them in a ring buffer. `N` is chosen dynamically depending on the rate at which RSSI values are being polled, so if fewer RSSI values are polled per second, `N` becomes smaller in order to keep up the responsiveness. This is the default behavior within the app. 
+
+The second, more advanced version uses an exponentially moving average incorporating the GPS position of the device taking the measurements (i.e., the smartphone). It assumes the target device has a static position while only the device taking the measurements is moving. The idea is then to dampen the variation of RSSI values while the variation in GPS coordinates is low, treating changes in RSSI values as measurement inaccuracies. 
+This is done by taking the formula for an exponential moving average: 
+
+```
+X_(t+1) = alpha * X_t + (1 - alpha) * Y
+```
+
+(where `Y` is a new value being added to the buffer `X`) and instead of setting the history factor `alpha` to a static value of, for example, `0.95`, as you usually do, adapting it dynamically: 
+
+```
+alpha = base_alpha + (1 - base_alpha) * beta * movement_factor
+```
+
+where `base_alpha` is a static value in `[0,1]`, for example `0.95`, and `beta` is a static value in `[0,1]` describing how strongly the non-history factor `(1 - alpha)` is dependent on GPS movement (so if `beta` is `1`, new RSSI values would have no impact at all on the buffer value as long as there was no GPS movement). 
+The `movement_factor` describes how much movement in GPS coordinates there is in an inverted manner, so the more movement, the smaller the `movement_factor`. Since such movement can range from 0 to infinity but a value in `[0,1]` is needed and it should grow smaller with increased movement, it is mapped using this formula: 
+
+```
+movement_factor = e ^ (-variation * metersPerDegree / base_movement)
+```
+
+where `variation` is the change in degrees of Longitude/Latitude, `metersPerDegree` is how many degrees of Longitude/Latitide correspond to a meter and `base_movement` is a scaling factor saying how many meters of movement cause a reduction of the `movement_factor` by `e^(-1) = 1/2 ≈ 1/2.7`. 
+`variation` is currently calculated simply via the Pythagorean theorem of the difference in Longitude/Latitude, which does not take spherical distortion into account, something which should be improved in the future. 
+`metersPerDegree` is being calculated as two times PI times the radius of earth divided by 360 degrees. 
+`base_movement` was empirically chosen as `10`, but perhaps more testing, which was not possible yet due to time constraints, could lead to a better choice. 
+Overall, while we think `e^(-x)` is a suitable function to map movement from its range `[0,infty)` to `[0,1]` inverted, the nature of this `x` is where future adaptions of this procedure should begin. 
+
+Since this method was added rather late in the development process and therefore not tested thoroughly, it is not the default behavior within our app, but it can be switched on in the Settings (via the option "Use GPS to improve RSSI / signal strength-based distance estimation."). 
+
 
 ## Testing
 
