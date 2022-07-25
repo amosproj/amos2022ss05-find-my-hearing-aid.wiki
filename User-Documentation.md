@@ -23,10 +23,12 @@ Based on the requirements provided by our customer, we identified the following 
 ## 2. Manage devices
 |Screenshot|Description|
 |--|--|
-|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">
-|▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> ▶️ By clicking on a listed device, you can change its name and it is now listed unter "Saved Devices"<br> ▶️ The point on the left of the name indicates if the device is currently emitting a bluetooth signal. If yes its green, if no grey.<br> ▶️ When clicking on the gear wheel the user is able to edit the label of the devide|
+|<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">|▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> ▶️ By clicking on a listed device, you can change its name and it is now listed unter "Saved Devices"<br> ▶️ The point on the left of the name indicates if the device is currently emitting a bluetooth signal. If yes its green, if no grey.<br> ▶️ When clicking on the gear wheel the user is able to edit the label of the devide|
 | Placeholder for label change screenshot, to be inserted later | ▶️ The user can edit the name of the device and save it afterwards. <br> ▶️ The user is also allowed to delete the device from the saved device list|
 |<img src="https://user-images.githubusercontent.com/74047429/172581290-f26bfda7-b069-4496-872b-2c2efda64d39.jpg" alt="drawing" width="370"/>|▶️ Having changed the name of the listed BLE device, it now appears with the new name in the upper area<br> ▶️ The original name of the BLE device is still listed below with a smaller font size<br> ▶️ The button to the right of the device navigates the user to the signal strength feature |
+
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/74047429/180859034-9c36f1f6-6fb9-4fb8-830d-444b7a1518d4.png">
+
 
 
 ## 3. Signal strength
