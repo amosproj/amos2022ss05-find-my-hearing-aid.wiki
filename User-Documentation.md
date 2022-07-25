@@ -2,7 +2,6 @@
 
 # Introduction
 With this user documentation we want to enable our users to **operate with our product successfully**. Of course, we hope that our app will be self-explanatory and intuitive for the most part. However, should any ambiguities arise, we would like to resolve them with the help of the following sections. 
-> **Please note** that the name of the features, the related functionality as well as the GUI will evolve as the project proceeds.
 
 # Overview
 Based on the requirements provided by our customer, we identified the following **core features** of our app. 
