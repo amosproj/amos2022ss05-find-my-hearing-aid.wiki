@@ -35,7 +35,8 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859034-9c36f1f6-6fb9-4fb8-830d-444b7a1518d4.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859212-0f1b0170-723d-4318-bd87-92e35b077858.png">|
 
-▶️ After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> 
+▶️ When you click on the button "NO DEVICE SELECTED! > CLICK TO SELECT A DEVICE <" on [Screen 01.1], you are forwarded to the following screen [Screen 02.1]<br>
+▶️After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> 
 ▶️ By clicking on a listed device, you can change its name and it is now listed unter "Saved Devices"<br> 
 ▶️ The point on the left of the name indicates if the device is currently emitting a bluetooth signal. If yes its green, if no grey.<br> 
 ▶️ When clicking on the gear wheel the user is able to edit the label of the devide<br>
