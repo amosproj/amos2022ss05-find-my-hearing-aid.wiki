@@ -63,13 +63,15 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172651-e91a5f67-511f-414b-8cfd-59ed717a18c9.png"> | <img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172752-a4618bbf-ef30-4aac-af47-d95aa4a584f7.png">
 
-
-
-▶️ When the user navigates to the MapSearch solution this screen appears<br> 
-▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
-▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> 
+▶️ When you navigate to the Map Search, the following screen appears **[Screen 04.1]**<br> 
+▶️ The red pin indicates the last known GPS location where the device was emitting a bluetooth signal<br> 
+▶️ You can click on the red pin to display additional information about the GPS coordinate **[Screen 04.2]**<br>
+▶️ The "OPEN IN MAPS" button allows you to switch to the operating system specific maps app<br> 
+▶️ You can also navigate to the maps app and start a navigation by clicking on the two buttons next to the "OPEN IN MAPS" button<br>
+▶️ You can zoom in or out by clicking on the "+" and "-" button<br>
+▶️ The button in the top right corner of the map centers the direction of the map<br>
 ▶️ The blue circle displays the current location of the smartphone<br> 
-▶️ The button below the map provides the name of the current device and allows the user to change it by clicking it
+▶️ As soon as a bluetooth signal is received by the device, a pop up is displayed that prompts you to switch to the Strength Search feature of the app **[Screen 04.3]**<br>
 
 
 
