@@ -82,9 +82,8 @@ Based on the requirements provided by our customer, we identified the following 
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172987-8189652f-007b-4c59-9861-44671b625629.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172929-6ed170ee-5fd7-422f-bfd7-5a6e4b658445.png">
 
 
-▶️ When the user navigates to the MapSearch solution this screen appears<br> 
-▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
-▶️ The "Open in Maps" button allows the user to switch to the OS specific map app and get a route towards the device<br> 
-▶️ The blue circle displays the current location of the smartphone<br> 
-▶️ The button below the map provides the name of the current device and allows the user to change it by clicking it
+▶️ When you navigate to the settings, the following screen appears **[Screen 05.1]**<br> 
+▶️ Here you can customize the app according to your personal preferences<br>
+▶️ 
+
 
