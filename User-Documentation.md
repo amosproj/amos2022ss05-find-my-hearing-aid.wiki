@@ -36,7 +36,7 @@ Based on the requirements provided by our customer, we identified the following 
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859034-9c36f1f6-6fb9-4fb8-830d-444b7a1518d4.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859212-0f1b0170-723d-4318-bd87-92e35b077858.png">|
 
 ▶️ When you click on the button "NO DEVICE SELECTED! > CLICK TO SELECT A DEVICE <" on **[Screen 01.1]**, you are forwarded to the following screen **[Screen 02.1]**<br>
-▶️ This page provides an overview of your saved devices and you can scan for available devices in your surrounding
+▶️ This page provides an overview of your saved devices and you can scan for available devices in your surrounding<br>
 ▶️ By clicking on the button "SCAN FOR AVAILABLE DEVICES", all devices are displayed that are currently emitting a BLE signal **[Screen 02.2]**<br> 
 ▶️ The loading circle next to "Available Devices" indicates that the app is currently searching for devices<br>
 ▶️ By clicking on a listed device, you can change its default name if desired and save it in order to store it permanently under "Saved Devices" **[Screen 02.3]**<br> 
