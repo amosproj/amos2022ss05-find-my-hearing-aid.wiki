@@ -35,16 +35,15 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180858399-34c390fd-bb51-486c-a476-7623df2bb288.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859034-9c36f1f6-6fb9-4fb8-830d-444b7a1518d4.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859212-0f1b0170-723d-4318-bd87-92e35b077858.png">|
 
-▶️ When you click on the button "NO DEVICE SELECTED! > CLICK TO SELECT A DEVICE <" on [Screen 01.1], you are forwarded to the following screen [Screen 02.1]<br>
-▶️After clicking on the button "SCAN FOR AVAILABLE DEVICES", all bluetooth emitting devices are displayed<br> 
-▶️ By clicking on a listed device, you can change its name and it is now listed unter "Saved Devices"<br> 
-▶️ The point on the left of the name indicates if the device is currently emitting a bluetooth signal. If yes its green, if no grey.<br> 
-▶️ When clicking on the gear wheel the user is able to edit the label of the devide<br>
-▶️ The user can edit the name of the device and save it afterwards. <br> 
-▶️ The user is also allowed to delete the device from the saved device list<br>
-▶️ Having changed the name of the listed BLE device, it now appears with the new name in the upper area<br> 
-▶️ The original name of the BLE device is still listed below with a smaller font size<br> 
-▶️ The button to the right of the device navigates the user to the signal strength feature 
+▶️ When you click on the button "NO DEVICE SELECTED! > CLICK TO SELECT A DEVICE <" on **[Screen 01.1]**, you are forwarded to the following screen **[Screen 02.1]**<br>
+▶️ This page provides an overview of your saved devices and you can scan for available devices in your surrounding
+▶️ By clicking on the button "SCAN FOR AVAILABLE DEVICES", all devices are displayed that are currently emitting a BLE signal **[Screen 02.2]**<br> 
+▶️ The loading circle next to "Available Devices" indicates that the app is currently searching for devices<br>
+▶️ By clicking on a listed device, you can change its default name if desired and save it in order to store it permanently under "Saved Devices" **[Screen 02.3]**<br> 
+▶️ In this case, you didn´t change the default name of the device <br>
+▶️ The small dot on the left of the device indicates if the device is currently emitting a bluetooth signal. If yes, the dot turns green, if no, it remains grey.<br> 
+▶️ You can click on the gear wheel to edit the label of the device or delete the device from the "Saved Devices" section<br>
+▶️ The original name of the BLE device is always listed below the individually assigned name with a smaller font size<br> 
 
 
 ## 3. Strength Search: 
