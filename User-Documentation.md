@@ -53,7 +53,8 @@ Based on the requirements provided by our customer, we identified the following 
 ## 4. Map Search: 
 |Screen 04.1|Screen 04.2|Screen 04.3|
 |--|--|--|
-|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172651-e91a5f67-511f-414b-8cfd-59ed717a18c9.png">
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172651-e91a5f67-511f-414b-8cfd-59ed717a18c9.png"> | <img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172752-a4618bbf-ef30-4aac-af47-d95aa4a584f7.png">
+
 
 
 ▶️ When the user navigates to the MapSearch solution this screen appears<br> 
@@ -66,9 +67,10 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 ## 5. Settings: 
-|Screen 05.1|
-|--|
-|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|
+|Screen 05.1|Screen 05.2 |
+|--|--|
+|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172987-8189652f-007b-4c59-9861-44671b625629.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172929-6ed170ee-5fd7-422f-bfd7-5a6e4b658445.png">
+
 
 ▶️ When the user navigates to the MapSearch solution this screen appears<br> 
 ▶️ The red pin indicates the last location where the device was emitting a bluetooth signal<br> 
