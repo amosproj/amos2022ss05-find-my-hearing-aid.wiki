@@ -51,8 +51,10 @@ Based on the requirements provided by our customer, we identified the following 
 |--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859646-66b7d90b-0392-40dd-bdd6-2c0ffe0eac6c.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859692-7817cebd-f1e0-419a-9b66-273bdd33f122.png">|
 
-▶️ When the user navigates to the signal strenght solution this screen appears<br> 
-▶️ Above the circle it states which device is currenty connected and displays the approximate distance to it<br> 
+▶️ When you navigate to the Strength Search, the following screen appears **[Screen 03.1]**<br> 
+▶️ If the BLE device is in range and emitting a signal, the app connects to the device after some seconds<br>
+▶️ As indicated by the text, if the connection is not possibly after a few seconds, you may be out of range or your device may be turned off and no bluetooth signal can be received<br>
+▶️ As soon as a signal is received, the current distance to your device is displayed **[Screen 03.2]**<br>
 ▶️ The varying circle indicates wether the user is moving closer or further away from the device<br> 
 ▶️ The button below the circle again provides the name of the current device and allows the user to change it by clicking it
 
