@@ -17,11 +17,17 @@ Based on the requirements provided by our customer, we identified the following 
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857007-8ca3e048-7fb5-4de8-b4cb-3873cb4062cb.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857459-43429c9b-ef8a-4e08-a02a-c78e07a19fc8.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180857739-31c89c9d-e0ae-48b2-a593-b56a866f8814.png">|
 
 
-▶️ When you open the app on your device, the following screen appears<br> 
-▶️ The two central buttons allow you to switch to the respective features<br> 
-▶️ In this case, the user has not yet selected a device, but can do so by clicking the button above the bar on the bottom<br> 
-▶️ The bottom bar also allows the user to jump to the respective functionalities as well as the settings<br> 
-▶️ On the top right corner the user has the chance to reach the guidance menu
+▶️ When you open the app on your device, the following screen appears [Screen 01.1]<br>
+▶️ The two central buttons allow you to switch to one of the two main features<br> 
+▶️ In this case, you have not yet selected a device as indicated by the button with the text "NO DEVICE SELECTED!"<br>
+▶️ You can do so by clicking the button<br> 
+▶️ The tab bar at the bottom also allows you to jump to the respective functionalities as well as to the settings<br> 
+▶️ On the top right corner you have the opportunity to ask for help by clicking on the question mark<br>
+▶️ As soon as you have clicked on the question mark, a screen-specific information is displayed [Screen 01.2] <br>
+▶️ In this case, additional information for the welcome screen is provided<br>
+▶️ The app also informs you if you have certain functionalities of your smartphone not activated, that are required in order for the app to work properly [Screen 01.3]<br>
+▶️ Having enabled the listed services, the popup won´t appear again <br>
+
 
 
 ## 2. Manage devices
