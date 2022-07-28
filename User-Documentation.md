@@ -84,6 +84,11 @@ Based on the requirements provided by our customer, we identified the following 
 
 ▶️ When you navigate to the settings, the following screen appears **[Screen 05.1]**<br> 
 ▶️ Here you can customize the app according to your personal preferences<br>
-▶️ 
+▶️ With "List devices without an advertised name in the devices scan" you can decide to also show BLE devices that have a name that does not allow conclusions to be drawn about the respective device<br>
+▶️ You can also decide to list devices even if the received signal is very weak, thus the device is very far away <br>
+▶️ You can change the time intervall for the Strength Search. Increasing the milliseconds will update the circle radius and the respective meter value less frequently <br>
+▶️ You can decide to include the current GPS-coordinate of the smartphone in the Strength Search in addition to the received RSSI signal from your BLE device <br>
+▶️ You can also change the time intervall for the Map Search. Increasing the milliseconds will update the last known location of your BLE device less frequently <br>
+▶️ With the two buttons you can reset your customized settings to the default settings and you can delete all listed BLE devices from the section "Saved Devices"
 
 
