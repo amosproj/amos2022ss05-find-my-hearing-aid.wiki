@@ -55,6 +55,7 @@ Based on the requirements provided by our customer, we identified the following 
 ▶️ If the BLE device is in range and emitting a signal, the app connects to the device after some seconds<br>
 ▶️ As indicated by the text, if the connection is not possibly after a few seconds, you may be out of range or your device may be turned off and no bluetooth signal can be received<br>
 ▶️ As soon as a signal is received, the current distance to your device is displayed **[Screen 03.2]**<br>
+▶️ You can find more information regarding our mapping from received signal to a meter value [here](https://github.com/amosproj/amos2022ss05-find-my-hearing-aid/wiki/Design-Documentation#rssi-to-meter-calculation)<br>
 ▶️ The varying circle indicates wether the user is moving closer or further away from the device<br> 
 ▶️ The button below the circle again provides the name of the current device and allows the user to change it by clicking it
 
