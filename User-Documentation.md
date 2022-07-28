@@ -1,4 +1,4 @@
-🚧 Status: July 12, 2022 | Version: 3
+🏁 Final Status 🏁: July 27, 2022 | Version: 4
 
 # Introduction
 With this user documentation we want to enable our users to **operate with our product successfully**. Of course, we hope that our app will be self-explanatory and intuitive for the most part. However, should any ambiguities arise, we would like to resolve them with the help of the following sections. 
