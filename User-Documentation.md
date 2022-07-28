@@ -46,7 +46,7 @@ Based on the requirements provided by our customer, we identified the following 
 ▶️ The original name of the BLE device is always listed below the individually assigned name with a smaller font size<br> 
 
 
-## 3. Strength Search: 
+## 3. Strength Search
 |Screen 03.1|Screen 03.2|
 |--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859646-66b7d90b-0392-40dd-bdd6-2c0ffe0eac6c.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859692-7817cebd-f1e0-419a-9b66-273bdd33f122.png">|
@@ -59,7 +59,7 @@ Based on the requirements provided by our customer, we identified the following 
 ▶️ The varying circle indicates wether the user is moving closer or further away from the device<br> 
 ▶️ The button below the circle again provides the name of the current device and allows the user to change it by clicking it
 
-## 4. Map Search: 
+## 4. Map Search
 |Screen 04.1|Screen 04.2|Screen 04.3|
 |--|--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/180859448-06329ecf-879d-4b63-a80b-81e9ee480e77.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172651-e91a5f67-511f-414b-8cfd-59ed717a18c9.png"> | <img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172752-a4618bbf-ef30-4aac-af47-d95aa4a584f7.png">
@@ -77,7 +77,7 @@ Based on the requirements provided by our customer, we identified the following 
 
 
 
-## 5. Settings: 
+## 5. Settings
 |Screen 05.1|Screen 05.2 |
 |--|--|
 |<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172987-8189652f-007b-4c59-9861-44671b625629.png">|<img width="300" alt="image" src="https://user-images.githubusercontent.com/74047429/181172929-6ed170ee-5fd7-422f-bfd7-5a6e4b658445.png">
