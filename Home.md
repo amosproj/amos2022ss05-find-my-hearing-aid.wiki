@@ -3,7 +3,7 @@ Welcome to the "Find my BLE device" wiki!
 
 This repository contains the documentation of our project, which is carried out in cooperation with [WSA](https://www.wsa.com). The objective of the project is the development of a platform-independent app using the framework [Xamarin](https://github.com/xamarin) that allows the management and especially the tracking of bluetooth low energy devices. 
 
-> Note: The project is currently **ongoing** and will be completed in early August 2022. For this reason, this wiki is **not complete** and is still subject to **ongoing adjustments**. 
+> Note: The project is finished.
 
 ***
 
